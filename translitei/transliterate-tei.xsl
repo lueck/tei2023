@@ -1,4 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- XSLT for transliterating tags
+
+USAGE from a project with ICU XPath bindings installed
+
+target/bin/xslt.sh -config:saxon-ext.xml \
+   -xsl:/home/clueck/Publikationen/tei2023/translitei/transliterate-tei.xsl \
+   -s:/home/clueck/Publikationen/tei2023/translitei/sad2-v1.xml
+
+-->
 <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
     xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:icu="https://unicode-org.github.io/icu/"
     xpath-default-namespace="http://www.tei-c.org/ns/1.0" exclude-result-prefixes="#all"
