@@ -5,7 +5,7 @@
     version="3.0">
     
     <!-- version 1.1 is important -->
-    <xsl:output method="xml" version="1.1"/>
+    <xsl:output method="xml" version="1.1" omit-xml-declaration="yes"/>
 
     <xsl:param name="transliterator" as="xs:string" select="'Latin-Arabic;'"/>
 
